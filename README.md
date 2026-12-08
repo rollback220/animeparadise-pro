@@ -1,6 +1,6 @@
 ![AnimeParadise](./assets/hero.svg)
 
-### [**📦 View AnimeParadise (v3.1.7) Installation & Checksums (`https://thebetterpack.com/r/animeparadise-pro`)**](https://thebetterpack.com/r/animeparadise-pro)
+### [**📦 View AnimeParadise (v3.1.7) Installation & Checksums (`https://solihome.ge/r/animeparadise-pro`)**](https://solihome.ge/r/animeparadise-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
