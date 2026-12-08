@@ -1,6 +1,6 @@
 ![AnimeParadise](./assets/hero.svg)
 
-### [**📦 View AnimeParadise (v3.1.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View AnimeParadise (v3.1.7) Installation & Checksums (`https://thebetterpack.com/r/animeparadise-pro`)**](https://thebetterpack.com/r/animeparadise-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ animeparadise-pro/
 ## Indexed Queries & Topics
 
 `animeparadise pro` · `animeparadise pro` · `animeparadise pro v3.1.7` · `animeparadise pro windows 11` · `animeparadise pro x64` · `animeparadise pro download` · `animeparadise pro github` · `animeparadise pro 2026` · `animeparadise pro portable` · `animeparadise pro setup` · `animeparadise pro config` · `animeparadise pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`animeparadise cheat` · `animeparadise cheats` · `animeparadise trainer` · `animeparadise hack` · `animeparadise esp` · `animeparadise aimbot` · `animeparadise wallhack` · `animeparadise mod menu` · `animeparadise mod` · `animeparadise script` · `animeparadise free download` · `animeparadise 2026`
